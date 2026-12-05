@@ -1,5 +1,5 @@
 // Textos de la página (landing + app), español e inglés.
-import { PRICE } from './config.js?v=1796482638';
+import { PRICE } from './config.js?v=1796483118';
 
 const cop = (n) => `$${Number(n).toLocaleString('es-CO')} COP`;
 
@@ -25,7 +25,6 @@ export const UI = {
     heroSub:
       'Convierte su chat de WhatsApp en historias para Instagram y un libro de su historia.',
     cta: 'Crear mi Love Wrapped',
-    exampleNote: 'Así se ve (ejemplo con un chat inventado)',
     giftLine: 'Hazlo con su chat, descárgalo y sorprende a tu persona favorita: mándale las historias, imprime el libro o muéstraselo en Nochebuena 🎁',
     freeNote: 'Mira 4 historias gratis antes de decidir',
     price: `${cop(PRICE.cop)} · unos US$${PRICE.usd.toFixed(2).replace('.', ',')}`,
@@ -170,7 +169,6 @@ export const UI = {
     tmNote: 'WhatsApp is a trademark of Meta. Love Wrapped is not affiliated with WhatsApp or Meta.',
     heroSub: 'Turn your WhatsApp chat into Instagram stories and a book of your story.',
     cta: 'Create my Love Wrapped',
-    exampleNote: 'This is how it looks (example with a made-up chat)',
     giftLine: 'Make it from your chat, download it and surprise your favorite person: send them the stories, print the book or show it to them on Christmas Eve 🎁',
     freeNote: 'See 4 stories free before you decide',
     price: `about US$${PRICE.usd.toFixed(2)} · charged as ${cop(PRICE.cop)}`,

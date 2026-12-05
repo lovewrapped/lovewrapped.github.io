@@ -22,8 +22,8 @@ import {
   ATTACH_LINE,
   ATTACH_ANDROID_LINE,
   mediaKind,
-} from './lexicon.js?v=1796482638';
-import { ChatError } from './errors.js?v=1796482638';
+} from './lexicon.js?v=1796483118';
+import { ChatError } from './errors.js?v=1796483118';
 
 // Caracteres invisibles que WhatsApp mete al principio de líneas y nombres.
 const INVISIBLE = /[​-‏‪-‮⁠-⁩\uFEFF]/g;

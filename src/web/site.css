@@ -220,7 +220,6 @@ input:focus{outline:2px solid var(--gold);outline-offset:1px}
 .examples::-webkit-scrollbar{display:none}
 .examples img{flex:none;width:44%;max-width:230px;height:auto;aspect-ratio:9/16;border-radius:14px;scroll-snap-align:center;box-shadow:0 12px 30px rgba(0,0,0,.4);background:#2A2550}
 @media (min-width:760px){.examples{justify-content:center;width:100%;margin:8px 0 0;padding:6px 0 16px}.examples img{width:170px}}
-.ex-note{font-size:.78rem;letter-spacing:.04em;color:var(--lilac);opacity:.7;margin-top:-10px;position:relative}
 .gift-line{max-width:34ch;font-size:.98rem;line-height:1.45;color:var(--cream);opacity:.92;position:relative}
 .free-note{font-size:.85rem;color:var(--lilac);opacity:.85;margin-top:-6px;position:relative}
 

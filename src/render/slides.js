@@ -2,9 +2,9 @@
 // Cada slide es un documento HTML independiente; luego se convierte a PNG.
 // Zona segura: Instagram tapa ~220 px arriba y ~260 px abajo.
 
-import { baseCSS, star, starField, esc, withEmoji, PALETTE } from './theme.js?v=1796482638';
-import { copy, formatters, shortNames } from './copy.js?v=1796482638';
-import { gemSvg } from './stones.js?v=1796482638';
+import { baseCSS, star, starField, esc, withEmoji, PALETTE } from './theme.js?v=1796483118';
+import { copy, formatters, shortNames } from './copy.js?v=1796483118';
+import { gemSvg } from './stones.js?v=1796483118';
 
 const W = 1080;
 const H = 1920;

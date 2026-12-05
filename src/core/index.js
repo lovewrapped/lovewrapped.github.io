@@ -1,10 +1,10 @@
 // Punto de entrada: recibe el archivo que sube la persona y devuelve
 // las estadísticas, o un error amigable. Todo ocurre en el dispositivo.
 
-import { parseChat } from './parser.js?v=1796482638';
-import { computeStats } from './stats.js?v=1796482638';
-import { isZip, bytesSource, blobSource, listEntries, pickChatEntry, readEntry, audioDurationsFromZip } from './zip.js?v=1796482638';
-import { ChatError, friendlyMessage } from './errors.js?v=1796482638';
+import { parseChat } from './parser.js?v=1796483118';
+import { computeStats } from './stats.js?v=1796483118';
+import { isZip, bytesSource, blobSource, listEntries, pickChatEntry, readEntry, audioDurationsFromZip } from './zip.js?v=1796483118';
+import { ChatError, friendlyMessage } from './errors.js?v=1796483118';
 
 export const MAX_FILE_BYTES = 200 * 1024 * 1024; // 200 MB para un .txt suelto o el chat dentro del zip
 // Un .zip con multimedia puede pesar varios GB: se lee por pedazos, así que
